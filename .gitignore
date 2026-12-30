@@ -1,0 +1,13 @@
+# Visual Studio files
+.vs/
+Debug/
+Release/
+x64/
+*.user
+
+# Private documents (student IDs, school-restricted specification)
+DSA Mini Project Report.docx
+MiniProject2120.pdf
+
+# Microsoft Office temporary files
+~$*

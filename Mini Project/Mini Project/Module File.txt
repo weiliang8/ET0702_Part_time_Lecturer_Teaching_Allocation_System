@@ -1,0 +1,5 @@
+Cloud Computing (C) : 2
+Linux (L) : 4
+Semiconductor  (S) : 3
+Robotics (R) : 1
+Electric Vehicle (V) : 4
