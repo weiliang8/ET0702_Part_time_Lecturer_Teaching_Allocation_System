@@ -1,22 +1,22 @@
-Developed for **ET0702: Data Structures and Algorithms**, AY2021/2022 Semester 2, Singapore Polytechnic.
+Developed for **ET0702: Data Structures and Algorithms**, AY2021/2022 Semester 2, Singapore Polytechnic
 
 # Part-Time Lecturer Teaching Allocation System
 
-A C++ console program that assigns part-time lecturers to module time slots, based on their module choices, feedback rating and teaching quota.
+A C++ console program that assigns part-time lecturers to module time slots, based on their module choices, feedback rating and teaching quota
 
 ## Problem
 
-A school has several modules, each needing a number of 2-hour time slots. Each part-time lecturer has a feedback rating, three module choices in order of preference, and a quota (the most slots they can teach). The program fills as many slots as it can while respecting everyone's choices and quota.
+A school has several modules, each needing a number of 2-hour time slots. Each part-time lecturer has a feedback rating, three module choices in order of preference, and a quota (the most slots they can teach). The program fills as many slots as it can while respecting everyone's choices and quota
 
 
 ## Data Structures
 
 | Data structure | How it is used |
 |---|---|
-| **Singly linked list** | Stores all lecturers, modules and allocation results. It grows as the files are read, so there is no fixed limit on the number of records. |
-| **Vector** | Stores each lecturer's module choices, the lecturers assigned to each module, and the ranked lists of names and ratings used during allocation. |
-| **Class** | Defines the nodes of each linked list and the functions that work on them. |
-| **String** | Stores names and the text read from the files before it is checked and converted to numbers. |
+| **Singly linked list** | Stores all lecturers, modules and allocation results. It grows as the files are read, so there is no fixed limit on the number of records |
+| **Vector** | Stores each lecturer's module choices, the lecturers assigned to each module, and the ranked lists of names and ratings used during allocation |
+| **Class** | Defines the nodes of each linked list and the functions that work on them |
+| **String** | Stores names and the text read from the files before it is checked and converted to numbers |
 
 ## Features
 
@@ -33,16 +33,16 @@ A school has several modules, each needing a number of 2-hour time slots. Each p
 
 Modules are processed in the order they appear in the module file. For each module, the program:
 
-1. Finds the lecturers who picked it as their 1st choice.
-2. Removes anyone who has already used up their quota.
-3. Gives one slot each to the remaining lecturers, highest rating first.
-4. If slots are still free, repeats with 2nd choices, then 3rd choices.
+1. Finds the lecturers who picked it as their 1st choice
+2. Removes anyone who has already used up their quota
+3. Gives one slot each to the remaining lecturers, highest rating first
+4. If slots are still free, repeats with 2nd choices, then 3rd choices
 
 ### Round 2: fill the remaining slots
 
-For each module that still has free slots, lecturers already teaching it can take **one more slot** each, highest rating first, if their quota allows.
+For each module that still has free slots, lecturers already teaching it can take **one more slot** each, highest rating first, if their quota allows
 
-Any slots still unfilled are shown as the module's **Balance**.
+Any slots still unfilled are shown as the module's **Balance**
 
 ## Example
 
@@ -64,11 +64,11 @@ Using the sample files in this repository:
 | Bruno Tan | 3.2 | V, S, R | 3 |
 | Selva Kumar | 4.1 | R, C, L | 4 |
 
-**Round 1:** three lecturers want Cloud Computing first, but it has only two slots. Hakim (4.5) and Hinny Kong (4.3) get them because they have the highest ratings. Four slots are left unfilled across Linux, Semiconductor and Electric Vehicle.
+**Round 1:** three lecturers want Cloud Computing first, but it has only two slots. Hakim (4.5) and Hinny Kong (4.3) get them because they have the highest ratings. Four slots are left unfilled across Linux, Semiconductor and Electric Vehicle
 
 ![Round 1 output](images/round-1.png)
 
-**Round 2:** lecturers with quota left take a second slot in those modules, and every slot is filled.
+**Round 2:** lecturers with quota left take a second slot in those modules, and every slot is filled
 
 ![Round 2 output and remaining quotas](images/round-2.png)
 
@@ -125,8 +125,8 @@ images/                          README screenshots
 
 ### Run the Program
 
-1. Open `Mini Project/Mini Project.sln` in Visual Studio. If you use a newer version than 2019, accept the prompt to retarget the project.
-2. Press **Ctrl+F5** to build and run.
+1. Open `Mini Project/Mini Project.sln` in Visual Studio. If you use a newer version than 2019, accept the prompt to retarget the project
+2. Press **Ctrl+F5** to build and run
 3. Enter the two file names when asked:
 
    ```
@@ -136,7 +136,7 @@ images/                          README screenshots
 
 ## Input File Format
 
-**Module file:** one module per line.
+**Module file:** one module per line
 
 ```
 Cloud Computing (C) : 2
@@ -145,7 +145,7 @@ Linux (L) : 4
 
 ![Sample module file](images/module-file.png)
 
-**Lecturer file:** four lines per lecturer, in this order: name, rating, three module codes, quota.
+**Lecturer file:** four lines per lecturer, in this order: name, rating, three module codes, quota
 
 ```
 Hinny Kong
@@ -158,11 +158,11 @@ C V S
 
 Rules for both files:
 
-- Module codes must be a single capital letter.
-- Names must include a capital letter.
-- Slots and quota must be whole numbers.
-- Every lecturer must list three choices, and each must match a code in the module file.
-- Do not leave a blank line at the end of the file.
+- Module codes must be a single capital letter
+- Names must include a capital letter
+- Slots and quota must be whole numbers
+- Every lecturer must list three choices, and each must match a code in the module file
+- Do not leave a blank line at the end of the file
 
 Exception handling: If a file is missing or a value is invalid, the program shows an error and exit the program. For example:
 
