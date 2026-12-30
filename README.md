@@ -1,4 +1,4 @@
-Developed for **ET0702: Data Structures and Algorithms**, Singapore Polytechnic.
+Developed for **ET0702: Data Structures and Algorithms**, AY2021/2022 Semester 2, Singapore Polytechnic.
 
 # Part-Time Lecturer Teaching Allocation System
 
