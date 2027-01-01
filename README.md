@@ -175,5 +175,5 @@ INVALID LECTURER RATING
 
 Built in a team of 3. I designed and wrote the **Round 1 allocation algorithm** in C++:
 
-- Designed a greedy algorithm that assigns lecturers to modules based on their preferences, ratings, teaching quotas and the slots available
+- Designed a algorithm that assigns lecturers to modules based on their preferences, ratings, teaching quotas and the slots available
 - Used linked lists, vectors and C++ standard library algorithms to store, rank and match the data
